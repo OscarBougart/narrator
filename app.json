@@ -1,0 +1,51 @@
+{
+  "expo": {
+    "name": "Narrator",
+    "slug": "narrator",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "narrator",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "Narrator uses the camera to record the clips it turns into nature-documentary narrations.",
+        "NSMicrophoneUsageDescription": "Narrator records sound alongside your clip."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#131F24"
+      },
+      "permissions": ["CAMERA", "RECORD_AUDIO"]
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      "expo-asset",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Narrator uses the camera to record the clips it turns into nature-documentary narrations.",
+          "microphonePermission": "Narrator records sound alongside your clip.",
+          "recordAudioAndroid": true
+        }
+      ],
+      "expo-video",
+      [
+        "expo-audio",
+        {
+          "microphonePermission": "Narrator records sound alongside your clip."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
