@@ -1,0 +1,12 @@
+{
+  "name": "narrator-proxy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Claude narration proxy for the Narrator app (Vercel serverless). Holds ANTHROPIC_API_KEY server-side so it never ships in the client bundle.",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.107.0"
+  },
+  "devDependencies": {
+    "@vercel/node": "^5.8.22"
+  }
+}
